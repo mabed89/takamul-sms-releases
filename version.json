@@ -1,6 +1,6 @@
 {
   "latest_version": "1.2.0",
   "build_number": 5,
-  "download_url": "https://githubusercontent.com",
+  "download_url": "https://raw.githubusercontent.com/mabed89/takamul-sms-releases/main/takamul_sms_v1.2.0.apk",
   "notes": "تحديث رئيسي (v1.2.0): إضافة لوحة تحكم رئيسية، مستكشف ذكي لأعمدة الإكسل مع معاينة الرسالة قبل الإرسال، إمكانية قراءة الرسالة كاملة من السجل، وحل ذكي لمشكلة الأذونات المقيدة في أندرويد 13+."
 }
